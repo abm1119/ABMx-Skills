@@ -1,0 +1,26 @@
+{
+  "name": "agentic-learning-mentor",
+  "version": "1.2.0",
+  "description": "Interactive AI mentoring skill for Agentic Workflows. Compatible with Claude Code, Antigravity, Cursor, Codex, Gemini-CLI, and 40+ agents. Delivers personalized 15-minute learning sessions.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github-abm1119:abm1119/agentic-learning-mentor.git"
+  },
+  "keywords": [
+    "ai-mentoring",
+    "agentic-workflows",
+    "adaptive-learning",
+    "education",
+    "agentic-ide",
+    "claude-code",
+    "antigravity",
+    "cursor-ide"
+  ],
+  "author": "abm1119",
+  "license": "MIT",
+  "type": "commonjs"
+}
